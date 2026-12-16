@@ -1,16 +1,18 @@
-## Hi there 👋
+# Mert Aytaç
 
-<!--
-**MertAytc/MertAytc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build mobile apps and data driven software, with hands-on work across Flutter, Python, applied machine learning, RAG, and IoT.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Smart Laundry Monitoring System](https://github.com/MertAytc/LaundryMonitoringAPI) — Full-stack project combining a Flutter app, FastAPI, PostgreSQL, image processing, and a Raspberry Pi sensor prototype.
+
+## Selected projects
+
+- [MatchMind](https://github.com/MertAytc/MatchMind) — Football match outcome prediction and model comparison.
+- [FTR-RAG](https://github.com/MertAytc/FTR-RAG) — Retrieval augmented generation project.
+- [kittApp](https://github.com/MertAytc/kittApp) — Flutter personal library app with book lookup.
+- [FindUrDreamCar](https://github.com/MertAytc/FindUrDreamCar) — Flutter app connected to a Python backend.
+
+## Technologies
+
+`Flutter` · `Dart` · `Python` · `FastAPI` · `PostgreSQL` · `OpenCV` · `Machine Learning` · `RAG`
